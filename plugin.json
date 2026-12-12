@@ -1,0 +1,11 @@
+{
+  "name": "oh-my-cannjudge",
+  "displayName": "oh-my-cannjudge (CANNJudge & Ascend 910B4 Toolkit)",
+  "version": "1.0.0",
+  "description": "Plugin bundle for CANNJudge operator workflows and Ascend 910B4 performance analysis: multi-account 183s cooldown routing, team and full ranking lookup, per-testcase Top-K submission analysis, optional pre-submit ELF checks, and six standalone Ascend 910B4 profiling and real-silicon micro-probe skills.",
+  "suggestedPrompts": [
+    "检查多账号冷却状态，按调度策略提交算子工程并输出逐测试点 Top-K 最优分析",
+    "按队伍名称跨页查询全量排行榜，并与第 1 名逐公开测试点对比耗时",
+    "分析编译产物 .o、msprof 指标、0.6ns 仿真 trace 或运行 910B4 真机微基准"
+  ]
+}

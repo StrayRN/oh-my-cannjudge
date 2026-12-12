@@ -1,0 +1,14 @@
+# OS & editor junk
+.DS_Store
+Thumbs.db
+
+# Python caches & tests
+**/__pycache__/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+
+# Local snapshots & transient captcha SVGs
+.ohmycannjudge/
+ohmycannjudge-captcha-*.svg
